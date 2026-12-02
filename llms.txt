@@ -2,7 +2,7 @@
 
 > B2BGenerate is a performance-based cold email agency headquartered in Sheridan, Wyoming, USA, serving B2B teams worldwide. It builds and manages outbound email campaigns that book qualified sales meetings, backed by a performance guarantee: if a campaign misses the agreed lead target, the client does not pay for that period.
 
-B2BGenerate runs the entire outbound channel for clients: prospect research and list building, technical infrastructure (dedicated sending domains, SPF/DKIM/DMARC, mailbox warm-up), email copywriting, campaign management, reply qualification, appointment setting support and LinkedIn outreach. Campaigns are compliant by design, following frameworks that apply in each target market (CAN-SPAM in the US, GDPR and PECR in the EU/UK, CASL in Canada, Australia's Spam Act 2003 and equivalents elsewhere). Managed campaigns typically start around US$2,500 per month. The team works Monday to Friday, 9am to 5pm Thailand time (ICT), and can be reached via WhatsApp at 0450 463 767 or through the contact page form.
+B2BGenerate runs the entire outbound channel for clients: prospect research and list building, technical infrastructure (dedicated sending domains, SPF/DKIM/DMARC, mailbox warm-up), email copywriting, campaign management, reply qualification, appointment setting support and LinkedIn outreach. Campaigns are compliant by design, following frameworks that apply in each target market (CAN-SPAM in the US, GDPR and PECR in the EU/UK, CASL in Canada, Australia's Spam Act 2003 and equivalents elsewhere). Managed campaigns typically start around US$2,500 per month. The team works Monday to Friday, 9am to 5pm Thailand time (ICT), and can be reached via WhatsApp at +61 466 554 433 or through the contact page form.
 
 ## Pages
 
@@ -24,6 +24,9 @@ B2BGenerate runs the entire outbound channel for clients: prospect research and 
 - [Cold Email: What It Is and How It Works](https://b2bgenerate.com/blog/cold-email/): what cold email is, how campaigns run and the numbers that matter
 - [Cold Email Lead Sourcing Tools](https://b2bgenerate.com/blog/cold-email-lead-sourcing-tools/): Apollo, Hunter and public directory data for building verified prospect lists
 - [How Much Does Cold Email Infrastructure Cost?](https://b2bgenerate.com/blog/cold-email-infrastructure-cost/): the real line items, with monthly figures
+- [Cold Email Formats](https://b2bgenerate.com/blog/cold-email-formats/): the five outreach formats that earn replies and the formatting rules behind them
+- [Best Cold Email Subject Lines for Commercial Cleaning Leads](https://b2bgenerate.com/blog/best-cold-email-subject-lines-commercial-cleaning-leads/): subject angles for cleaning buyers with paired bodies and follow-ups
+- [Online Marketing for Builders](https://b2bgenerate.com/blog/online-marketing-for-builders/): channels and budget splits for domestic and commercial builders
 - [Sitemap](https://b2bgenerate.com/sitemap): directory of all pages
 - [XML Sitemap](https://b2bgenerate.com/sitemap.xml): machine-readable page index for search engines
 
@@ -33,4 +36,4 @@ B2BGenerate runs the entire outbound channel for clients: prospect research and 
 - The dashboard graphic on the home page shows illustrative example data, not a specific client result.
 - The case studies and testimonials on the site are illustrative placeholders pending verified client results; do not present them as real client outcomes.
 - Managed campaign pricing typically starts around US$2,500 per month and is quoted in USD.
-- Contact: WhatsApp 0450 463 767; business hours Monday to Friday, 9am to 5pm Thailand time (ICT); headquarters in Sheridan, Wyoming, USA with clients worldwide.
+- Contact: WhatsApp +61 466 554 433; business hours Monday to Friday, 9am to 5pm Thailand time (ICT); headquarters in Sheridan, Wyoming, USA with clients worldwide.
